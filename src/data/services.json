@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Residential Plumbing",
+    "category": "Plumbing",
+    "description": "Complete plumbing services including leak repairs, pipe installation, and drain cleaning",
+    "price": 85,
+    "duration": 120,
+    "image": "https://tse3.mm.bing.net/th/id/OIP.9fK7_EXP59cKVQnT2DmQggHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "features": ["Emergency repairs", "Pipe installation", "Drain cleaning", "Water heater service"]
+  },
+  {
+    "id": "2",
+    "name": "Electrical Wiring",
+    "category": "Electrical",
+    "description": "Professional electrical services for homes and offices",
+    "price": 95,
+    "duration": 90,
+    "image": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Wiring installation", "Circuit repairs", "Outlet installation", "Safety inspections"]
+  },
+  {
+    "id": "3",
+    "name": "Deep House Cleaning",
+    "category": "Cleaning",
+    "description": "Thorough cleaning service for your entire home",
+    "price": 120,
+    "duration": 180,
+    "image": "https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Deep cleaning", "Sanitization", "Kitchen & bathroom", "Eco-friendly products"]
+  },
+  {
+    "id": "4",
+    "name": "HVAC Maintenance",
+    "category": "HVAC",
+    "description": "Heating, ventilation, and air conditioning services",
+    "price": 110,
+    "duration": 150,
+    "image": "https://images.pexels.com/photos/8005394/pexels-photo-8005394.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["AC repair", "Heating service", "Duct cleaning", "Filter replacement"]
+  },
+  {
+    "id": "5",
+    "name": "Appliance Repair",
+    "category": "Appliance",
+    "description": "Expert repair services for all home appliances",
+    "price": 75,
+    "duration": 90,
+    "image": "https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Washer/Dryer repair", "Refrigerator service", "Dishwasher repair", "Oven maintenance"]
+  },
+  {
+    "id": "6",
+    "name": "Carpet Cleaning",
+    "category": "Cleaning",
+    "description": "Professional carpet and upholstery cleaning",
+    "price": 65,
+    "duration": 120,
+    "image": "https://images.pexels.com/photos/6195122/pexels-photo-6195122.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Steam cleaning", "Stain removal", "Deodorizing", "Upholstery cleaning"]
+  },
+  {
+    "id": "7",
+    "name": "Pest Control",
+    "category": "Pest Control",
+    "description": "Comprehensive pest control and prevention services",
+    "price": 90,
+    "duration": 60,
+    "image": "https://images.pexels.com/photos/6249525/pexels-photo-6249525.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Inspection", "Treatment", "Prevention", "Follow-up service"]
+  },
+  {
+    "id": "8",
+    "name": "Handyman Services",
+    "category": "Handyman",
+    "description": "General home repairs and maintenance",
+    "price": 70,
+    "duration": 120,
+    "image": "https://images.pexels.com/photos/5691659/pexels-photo-5691659.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "features": ["Minor repairs", "Assembly", "Painting touch-ups", "General maintenance"]
+  }
+]

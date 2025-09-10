@@ -1,0 +1,176 @@
+[
+  {
+    "id": "1",
+    "name": "Mike Johnson",
+    "email": "mike@example.com",
+    "phone": "+1-555-0101",
+    "avatar": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Plumbing", "HVAC"],
+    "rating": 4.8,
+    "reviewCount": 127,
+    "experience": 8,
+    "description": "Licensed plumber with 8+ years of experience. Specializing in residential and commercial plumbing solutions.",
+    "services": ["1", "4"],
+    "location": "Downtown Area",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-20",
+        "timeSlots": ["09:00", "11:00", "14:00", "16:00"]
+      },
+      {
+        "date": "2025-01-21",
+        "timeSlots": ["08:00", "10:00", "13:00", "15:00"]
+      },
+      {
+        "date": "2025-01-22",
+        "timeSlots": ["09:00", "11:00", "14:00"]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Sarah Williams",
+    "email": "sarah@example.com",
+    "phone": "+1-555-0102",
+    "avatar": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Electrical"],
+    "rating": 4.9,
+    "reviewCount": 89,
+    "experience": 6,
+    "description": "Certified electrician providing safe and reliable electrical services for homes and businesses.",
+    "services": ["2"],
+    "location": "North Side",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-20",
+        "timeSlots": ["08:00", "10:00", "13:00", "15:00"]
+      },
+      {
+        "date": "2025-01-21",
+        "timeSlots": ["09:00", "11:00", "14:00", "16:00"]
+      },
+      {
+        "date": "2025-01-23",
+        "timeSlots": ["08:00", "10:00", "12:00"]
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Clean Pro Team",
+    "email": "info@cleanpro.com",
+    "phone": "+1-555-0103",
+    "avatar": "https://images.pexels.com/photos/4239037/pexels-photo-4239037.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Cleaning"],
+    "rating": 4.7,
+    "reviewCount": 203,
+    "experience": 5,
+    "description": "Professional cleaning service with eco-friendly products and experienced staff.",
+    "services": ["3", "6"],
+    "location": "City Wide",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-20",
+        "timeSlots": ["09:00", "12:00", "15:00"]
+      },
+      {
+        "date": "2025-01-21",
+        "timeSlots": ["08:00", "11:00", "14:00"]
+      },
+      {
+        "date": "2025-01-22",
+        "timeSlots": ["10:00", "13:00", "16:00"]
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "David Chen",
+    "email": "david@example.com",
+    "phone": "+1-555-0104",
+    "avatar": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Appliance Repair"],
+    "rating": 4.6,
+    "reviewCount": 156,
+    "experience": 10,
+    "description": "Expert appliance technician with 10+ years of experience repairing all major brands.",
+    "services": ["5"],
+    "location": "South District",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-20",
+        "timeSlots": ["10:00", "13:00", "16:00"]
+      },
+      {
+        "date": "2025-01-22",
+        "timeSlots": ["09:00", "12:00", "15:00"]
+      },
+      {
+        "date": "2025-01-23",
+        "timeSlots": ["08:00", "11:00", "14:00"]
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Alex Rodriguez",
+    "email": "alex@example.com",
+    "phone": "+1-555-0105",
+    "avatar": "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Pest Control"],
+    "rating": 4.8,
+    "reviewCount": 94,
+    "experience": 7,
+    "description": "Licensed pest control specialist providing safe and effective solutions for all pest problems.",
+    "services": ["7"],
+    "location": "Metro Area",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-21",
+        "timeSlots": ["09:00", "11:00", "14:00", "16:00"]
+      },
+      {
+        "date": "2025-01-22",
+        "timeSlots": ["08:00", "10:00", "13:00"]
+      },
+      {
+        "date": "2025-01-23",
+        "timeSlots": ["09:00", "12:00", "15:00"]
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Tom Builder",
+    "email": "tom@example.com",
+    "phone": "+1-555-0106",
+    "avatar": "https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=150",
+    "specialization": ["Handyman"],
+    "rating": 4.5,
+    "reviewCount": 78,
+    "experience": 12,
+    "description": "Experienced handyman offering reliable solutions for all your home repair and maintenance needs.",
+    "services": ["8"],
+    "location": "West End",
+    "verified": true,
+    "availability": [
+      {
+        "date": "2025-01-20",
+        "timeSlots": ["08:00", "11:00", "15:00"]
+      },
+      {
+        "date": "2025-01-21",
+        "timeSlots": ["09:00", "12:00", "16:00"]
+      },
+      {
+        "date": "2025-01-23",
+        "timeSlots": ["10:00", "13:00", "17:00"]
+      }
+    ]
+  }
+]

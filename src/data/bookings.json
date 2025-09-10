@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "userId": "user1",
+    "providerId": "1",
+    "serviceId": "1",
+    "date": "2025-01-18",
+    "time": "14:00",
+    "status": "completed",
+    "totalAmount": 85,
+    "paymentStatus": "paid",
+    "notes": "Fixed kitchen sink leak",
+    "createdAt": "2025-01-15T10:00:00Z",
+    "updatedAt": "2025-01-18T16:30:00Z"
+  },
+  {
+    "id": "2",
+    "userId": "user1",
+    "providerId": "2",
+    "serviceId": "2",
+    "date": "2025-01-22",
+    "time": "10:00",
+    "status": "confirmed",
+    "totalAmount": 95,
+    "paymentStatus": "paid",
+    "notes": "Install new outlet in bedroom",
+    "createdAt": "2025-01-16T14:30:00Z",
+    "updatedAt": "2025-01-16T14:30:00Z"
+  },
+  {
+    "id": "3",
+    "userId": "user1",
+    "providerId": "3",
+    "serviceId": "3",
+    "date": "2025-01-25",
+    "time": "09:00",
+    "status": "pending",
+    "totalAmount": 120,
+    "paymentStatus": "pending",
+    "notes": "Deep cleaning for entire house",
+    "createdAt": "2025-01-17T09:15:00Z",
+    "updatedAt": "2025-01-17T09:15:00Z"
+  },
+  {
+    "id": "4",
+    "userId": "user2",
+    "providerId": "1",
+    "serviceId": "1",
+    "date": "2025-01-19",
+    "time": "11:00",
+    "status": "in-progress",
+    "totalAmount": 85,
+    "paymentStatus": "paid",
+    "notes": "Bathroom pipe repair",
+    "createdAt": "2025-01-17T16:45:00Z",
+    "updatedAt": "2025-01-19T11:00:00Z"
+  }
+]
